@@ -1,48 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-13T10:21:02.917Z",
+  "generatedAt": "2026-12-15T11:06:33.782Z",
   "repo": {
-    "connectorId": 46,
+    "connectorId": 48,
     "repoSlug": "harshcoder690/leapwork-git-version-control",
     "baseBranch": "main"
   },
   "team": {
-    "assetId": 2410,
+    "assetId": 2949,
     "displayId": "TM-1",
-    "name": "New team"
+    "name": "harsh-swagger-team"
   },
   "tree": [
     {
-      "assetId": 2491,
-      "displayId": "TC-2",
-      "name": "Add Category to a test case",
+      "assetId": 2973,
+      "displayId": "TC-5",
+      "name": "LoginToRetailDemo",
       "kind": "test-case",
-      "repoPath": "TC-2-Add-Category-to-a-test-case.spec.ts"
-    },
-    {
-      "assetId": 2490,
-      "displayId": "TC-1",
-      "name": "Add Category",
-      "kind": "test-case",
-      "repoPath": "TC-1-Add-Category.spec.ts"
+      "repoPath": "TC-5-LoginToRetailDemo.spec.ts"
     }
   ],
   "files": [
     {
-      "assetId": 2490,
+      "assetId": 2973,
       "assetKind": "test-case",
-      "displayId": "TC-1",
-      "name": "Add Category",
-      "repoPath": "TC-1-Add-Category.spec.ts",
-      "parentAssetId": 2410
-    },
-    {
-      "assetId": 2491,
-      "assetKind": "test-case",
-      "displayId": "TC-2",
-      "name": "Add Category to a test case",
-      "repoPath": "TC-2-Add-Category-to-a-test-case.spec.ts",
-      "parentAssetId": 2410
+      "displayId": "TC-5",
+      "name": "LoginToRetailDemo",
+      "repoPath": "TC-5-LoginToRetailDemo.spec.ts",
+      "parentAssetId": 2949
     }
   ]
 }
